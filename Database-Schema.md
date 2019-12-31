@@ -1,4 +1,4 @@
-## Users
+## `Users`
 |    column name     | data type          | details  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
