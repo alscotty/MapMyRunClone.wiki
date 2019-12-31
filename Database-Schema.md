@@ -11,19 +11,20 @@
 * index on username, unique: true
 * index on session_token, unique: true
 
-##`Routes`
+## `Routes`
 |    column name     | data type          | details  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
-| title | string | not null|
+| title | string | not null |
 | user_id | integer | not null, indexed, foreign key|
 | map_data | string | not null |
 | created_at | datetime      |    not null |
 | updated_at | datetime      |    not null |
-*index on user_id
-*user_id references Users
 
-##`Friendships`
+* index on user_id
+* user_id references Users
+
+## `Friendships`
 |    column name     | data type          | details  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
@@ -31,12 +32,13 @@
 | friend_id | integer | not null, indexed, foreign key |
 | created_at | datetime      |    not null |
 | updated_at | datetime      |    not null |
-*index on user_id
-*index on friend_id
-*user_id references Users
-*friend_id references Users
 
-##`Comments`
+* index on user_id
+* index on friend_id
+* user_id references Users
+* friend_id references Users
+
+## `Comments`
 |    column name     | data type          | details  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
@@ -45,10 +47,11 @@
 | content | string | not null |
 | created_at | datetime      |    not null |
 | updated_at | datetime      |    not null |
-*index on route_id
-*index on user_id
-*route_id references Routes
-*user_id references Users
+
+* index on route_id
+* index on user_id
+* route_id references Routes
+* user_id references Users
 
 
 
