@@ -19,7 +19,7 @@
 | user_id | integer | not null, indexed, foreign key|
 | time | integer | |
 | miles | integer | not null |
-| coord_data | string | not null |
+| coord_data | jsonb | not null |
 | created_at | datetime      |    not null |
 | updated_at | datetime      |    not null |
 
