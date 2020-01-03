@@ -1,23 +1,23 @@
 ## Frontend Routes
 
 Our components are organized as follows:
-* Root
-    - App
-        * NavBar
+* `Root`
+    - `App`
+        * `NavBar`
         * (main component goes here)
-        * Footer
+        * `Footer`
         
-The following routes, defined in App, will render components between NavBar and Footer.
-* /
-    - Splash
-* /login
-    - SessionForm
-* /users/:userId
-    - User Profile
-    - Route Index
-        * RouteIndexItem
-* /routes/new
-    - RouteForm
-* /routes/:routeId
-    - RouteShow
+The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+* `/`
+    - `Splash`
+* `/login`
+    - `SessionForm`
+* `/users/:userId`
+    - `UserProfileComponent`
+    - `RouteIndex`
+        * `RouteIndexItem`
+* `/routes/new`
+    - `RouteForm`
+* `/routes/:routeId`
+    - `RouteShow`
     
