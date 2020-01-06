@@ -22,4 +22,5 @@
 ## friends
 - `POST /api/friends` -friend
 - `DELETE /api/friends` -unfriend
+- `GET /api/friends` -view current friends
 
