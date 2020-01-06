@@ -32,9 +32,9 @@
 | id      | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key|
 | friend_id | integer | not null, indexed, foreign key |
+| pending_request | boolean | not null |
 | created_at | datetime      |    not null |
 | updated_at | datetime      |    not null |
-| pending_request | boolean | not null |
 
 * index on user_id
 * index on friend_id
