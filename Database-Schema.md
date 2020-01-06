@@ -19,12 +19,24 @@
 | user_id | integer | not null, indexed, foreign key|
 | time | integer | |
 | miles | integer | not null |
-| coord_data | jsonb | not null |
+| coordinates | string | not null, indexed |
 | created_at | datetime      |    not null |
 | updated_at | datetime      |    not null |
 
 * index on user_id
 * user_id references Users
+
+## `Coordinates`
+|    column name     | data type          | details  |
+| ------------- |:-------------:| -----:|
+| id | integer | not null |
+| route_id | integer | not null, indexed, foreign key |
+| lat | float | not null |
+| lng | float | not null |
+| ord | integer | not null |
+
+* index on route_id
+* route_id references Routes
 
 ## `Friendships`
 |    column name     | data type          | details  |
