@@ -44,12 +44,10 @@
      currentUserId: 4
    },
 
-   ui: {
-     errors: {
+   errors: {
         login: ['Incorrect login credentials'],
         routeForm: ['Title text required'],
         commentForm: ['Comment cannot be blank']
-     }
    }
 
 }
