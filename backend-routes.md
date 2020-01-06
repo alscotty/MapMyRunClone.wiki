@@ -18,7 +18,7 @@
 ## comments
 - `GET /api/routes/:route_id/comments` -to display all comments for a given route
 - `POST /api/routes/:route_id/comments` -create a new comment
-- `DELETE /api/routes/:route_id/comments/:id` -remove a comment
+- `DELETE /api/comments/:id` -remove a comment
 ## friends
 - `POST /api/friends` -friend
 - `DELETE /api/friends` -unfriend
