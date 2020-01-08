@@ -12,7 +12,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     - `Splash`
 * `/login or /signup`
     - `SessionForm`
-* `/users/:userId`
+* `/routes`
     - `UserProfileComponent`
     - `RouteIndex`
         * `RouteIndexItem`
