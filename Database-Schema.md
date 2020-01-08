@@ -18,7 +18,7 @@
 | title | string | not null |
 | user_id | integer | not null, indexed, foreign key|
 | time | integer | |
-| miles | integer | not null |
+| miles | float | not null |
 | coordinates | string | not null, indexed |
 | created_at | datetime      |    not null |
 | updated_at | datetime      |    not null |
