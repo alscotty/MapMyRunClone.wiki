@@ -15,6 +15,9 @@
 - `GET /api/routes/:id` -show one route
 - `PATCH  /api/routes/:id` -edit a route
 - `DELETE /api/routes/:id` -delete a route
+## coordinates
+- `POST /api/routes/:id` -create new coordinate
+- `DELETE /api/coordinates` -delete a coordinate
 ## comments
 - `GET /api/routes/:route_id/comments` -to display all comments for a given route
 - `POST /api/routes/:route_id/comments` -create a new comment
