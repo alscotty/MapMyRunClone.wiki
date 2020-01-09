@@ -2,7 +2,7 @@ Welcome to the MapMyRunClone wiki!
 
 ## MapMyRunClone Design Docs
 
-[MapMyRunClone(pending)](#)
+[MapMyRunClone](https://mapmyrunclone.herokuapp.com/#/)
 
 * [MVP List](https://github.com/alscotty/MapMyRunClone/wiki/MVP-List)
 * [Schema](https://github.com/alscotty/MapMyRunClone/wiki/Database-Schema)
