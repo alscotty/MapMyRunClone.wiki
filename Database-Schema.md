@@ -26,6 +26,22 @@
 * index on user_id
 * user_id references Users
 
+## `Workouts`
+|    column name     | data type          | details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key |
+| user_id | integer | not null, indexed, foreign key|
+| route_id | integer | indexed, foreign key |
+| title | string | not null |
+| description | string |  |
+| time | integer | not null |
+| miles | float | not null |
+| created_at | datetime      |    not null |
+| updated_at | datetime      |    not null |
+
+* route_id references Routes
+* user_id references Users
+
 ## `Coordinates`
 |    column name     | data type          | details  |
 | ------------- |:-------------:| -----:|
