@@ -39,6 +39,7 @@
 | created_at | datetime      |    not null |
 | updated_at | datetime      |    not null |
 
+* indices on route_id and user_id
 * route_id references Routes
 * user_id references Users
 
