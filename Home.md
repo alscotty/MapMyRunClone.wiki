@@ -1,8 +1,8 @@
-Welcome to the MapMyRunClone wiki!
+Welcome to the RapMyMun wiki!
 
-## MapMyRunClone Design Docs
+## RapMyMun Design Docs
 
-[MapMyRunClone](https://mapmyrunclone.herokuapp.com/#/)
+[RapMyMun](https://rapmymun.herokuapp.com/#/)
 
 * [MVP List](https://github.com/alscotty/MapMyRunClone/wiki/MVP-List)
 * [Schema](https://github.com/alscotty/MapMyRunClone/wiki/Database-Schema)
